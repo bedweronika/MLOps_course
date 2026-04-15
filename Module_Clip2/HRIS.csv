@@ -1,0 +1,3 @@
+employee_id;first_name;last_name;genger;date_of_birth;position;deparment;location;hire_date;termination_date;salary;email
+1;Alex;Doe;male;01.01.1959;CEO;;Zurich;01.06.1992;;150000;alex.does@gmail.com
+2;Sara;Aras;female;06.05.1978;Head of HR;HR;Zurich;01.03.1999;;120000;saraaras@gmail.com
